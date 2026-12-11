@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Website Features</title>
+
+
+
+  <style>
+
+    body {
+
+      font-family: Arial;
+
+      background-color: #f2f2f2;
+
+      padding: 30px;
+
+    }
+
+
+
+    h1 {
+
+      text-align: center;
+
+      color: darkblue;
+
+    }
+
+
+
+    .features {
+
+      width: 70%;
+
+      margin: auto;
+
+    }
+
+
+
+    .feature {
+
+      background-color: white;
+
+      padding: 20px;
+
+      margin: 15px;
+
+      border-radius: 10px;
+
+      box-shadow: 0 2px 5px gray;
+
+      transition: 0.3s;
+
+    }
+
+
+
+    /* Odd numbered items */
+
+    .feature:nth-child(odd) {
+
+      background-color: #e6f0ff;
+
+    }
+
+
+
+    /* Even numbered items */
+
+    .feature:nth-child(even) {
+
+      background-color: #ffffff;
+
+    }
+
+
+
+    /* Checkmark using before */
+
+    .feature::before {
+
+      content: "✓ ";
+
+      color: green;
+
+      font-size: 20px;
+
+      font-weight: bold;
+
+    }
+
+
+
+    /* Last item styling */
+
+    .feature:last-child {
+
+      background-color: #d1f7e2;
+
+      border: 2px solid green;
+
+    }
+
+
+
+    /* Hover effect */
+
+    .feature:hover {
+
+      background-color: #ffe6cc;
+
+      transform: translateY(-5px);
+
+    }
+
+
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <h1>Our Features</h1>
+
+
+
+  <div class="features">
+
+
+
+    <div class="feature">
+
+      <h3>Easy to Use</h3>
+
+      <p>Our website is simple and easy to use for everyone.</p>
+
+    </div>
+
+
+
+    <div class="feature">
+
+      <h3>Fast Performance</h3>
+
+      <p>Our website loads quickly and saves your time.</p>
+
+    </div>
+
+
+
+    <div class="feature">
+
+      <h3>Secure Platform</h3>
+
+      <p>Your data is safe and protected on our platform.</p>
+
+    </div>
+
+
+
+    <div class="feature">
+
+      <h3>24/7 Support</h3>
+
+      <p>We provide support whenever you need help.</p>
+
+    </div>
+
+
+
+    <div class="feature">
+
+      <h3>Mobile Friendly</h3>
+
+      <p>Our website works on mobile phones and computers.</p>
+
+    </div>
+
+
+
+  </div>
+
+
+
+</body>
+
+</html>
+

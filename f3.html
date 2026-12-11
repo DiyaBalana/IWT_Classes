@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StyleHub Products</title>
+
+    <style>
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        
+        nav {
+            background-color: #000000;
+            color: rgb(248, 249, 249);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: rgb(61, 115, 175);
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        
+        .hero {
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        
+        .hero h1 {
+            font-size: 40px;
+            color: #5488ab;
+            animation: slideup ease;
+        }
+
+        @keyframes slideup{
+            from {
+                transform: translateY(100px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        
+        .hero p {
+            font-size: 18px;
+            color: #864569;
+            margin: 25px 0;
+            animation: slideUp 2s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(100x);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        
+        button {
+            background-color: #333;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+
+        
+        .sale {
+            background-color: rgb(56, 93, 144);
+            color: white;
+            padding: 25px 0;
+            font-size: 28px;
+            font-weight: bold;
+            white-space: nowrap;
+            overflow: hidden;
+        }
+
+        .sale span {
+            display: inline-block;
+            padding-left: 100%;
+            animation: moveSale 8s linear infinite;
+        }
+
+        @keyframes moveSale {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-100%);
+            }
+        }
+
+        body {
+            background-color: #eaf3fc;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            margin-top: 40px;
+            color: black;
+        }
+
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 35px;
+            margin-top: 35px;
+        }
+
+        .card {
+            background-color: #f5f9ff;
+            width: 250px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        .image {
+            background-color: #b8c9dc;
+            height: 205px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            color: #8295aa;
+        }
+
+        .card h3 {
+            margin-top: 22px;
+        }
+
+        .card p {
+            color: #d65b83;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d65b83;
+        }
+        .loading {
+    margin: 40px auto;
+    text-align: center;
+}
+
+.loading p {
+    font-size: 18px;
+    color: #555;
+    font-weight: bold;
+}
+
+.loader {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #cbd8e8;
+    border-top: 5px solid #e63950;
+    border-radius: 50%;
+    margin: 20px auto;
+    animation: rotate 1s linear infinite;
+}
+
+keyframerotate{
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <nav>
+        <h2>StyleHub</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Welcome to StyleHub</h1>
+
+        <p>
+            Discover the latest fashion trends and upgrade
+            your style with our exclusive collection.
+        </p>
+
+        <button>Explore Collection</button>
+
+    </section>
+
+    <div class="sale">
+        <span>MEGA SALE - 50% OFF</span>
+    </div>
+    <div class="bell">👌</div>
+
+
+    <h1>Our Latest Products</h1>
+
+    <div class="products">
+
+        <div class="card">
+            <div class="image">Shoes</div>
+            <h3>Running Shoes</h3>
+            <p>₹1999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Watch</div>
+            <h3>Smart Watch</h3>
+            <p>₹2499</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <div class="image">Bag</div>
+            <h3>Teavel bag</h3>
+            <p>₹1499</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="loading">
+    <p>Loading Products...</p>
+    <div class="loader"></div>
+</div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Notification Boxes</title>
+
+
+
+  <style>
+
+    body {
+
+      font-family: Arial;
+
+      background-color: #f2f2f2;
+
+      padding: 30px;
+
+    }
+
+
+
+    .box {
+
+      background-color: white;
+
+      padding: 20px;
+
+      margin: 15px auto;
+
+      width: 60%;
+
+      border-radius: 8px;
+
+      box-shadow: 0 2px 8px gray;
+
+      position: relative;
+
+    }
+
+
+
+    /* First notification - Error */
+
+    .box:first-child {
+
+      border-left: 6px solid red;
+
+    }
+
+
+
+    /* Last notification - Information */
+
+    .box:last-child {
+
+      border-left: 6px solid blue;
+
+    }
+
+
+
+    /* Other notifications */
+
+    .box:nth-child(2) {
+
+      border-left: 6px solid orange;
+
+    }
+
+
+
+    .box:nth-child(3) {
+
+      border-left: 6px solid green;
+
+    }
+
+
+
+    /* Symbol before message */
+
+    .box::before {
+
+      content: "✓";
+
+      font-size: 20px;
+
+      font-weight: bold;
+
+      margin-right: 10px;
+
+    }
+
+
+
+    .box:nth-child(1)::before {
+
+      content: "✖";
+
+      color: red;
+
+    }
+
+
+
+    .box:nth-child(2)::before {
+
+      content: "ℹ";
+
+      color: blue;
+
+    }
+
+
+
+    .box:nth-child(3)::before {
+
+      content: "⚠";
+
+      color: orange;
+
+    }
+
+
+
+    .box:nth-child(4)::before {
+
+      content: "✓";
+
+      color: green;
+
+    }
+
+
+
+    /* Decorative element after */
+
+    .box::after {
+
+      content: "";
+
+      position: absolute;
+
+      right: 0;
+
+      top: 0;
+
+      width: 5px;
+
+      height: 100%;
+
+      background-color: lightgray;
+
+      border-radius: 5px;
+
+    }
+
+
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <div class="box">
+
+    <h3>Error</h3>
+
+    <p>Something went wrong. Please try again.</p>
+
+  </div>
+
+
+
+  <div class="box">
+
+    <h3>Information</h3>
+
+    <p>Your information has been updated.</p>
+
+  </div>
+
+
+
+  <div class="box">
+
+    <h3>Warning</h3>
+
+    <p>Please check your details carefully.</p>
+
+  </div>
+
+
+
+  <div class="box">
+
+    <h3>Success</h3>
+
+    <p>Your task has been completed successfully.</p>
+
+  </div>
+
+
+
+</body>
+
+</html>
+

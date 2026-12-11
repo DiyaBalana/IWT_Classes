@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Navigation Menu</title>
+
+
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background: #f2f2f2;
+
+    }
+
+
+
+    nav {
+
+      display: flex;
+
+      justify-content: center;
+
+      background: white;
+
+      padding: 15px;
+
+      margin: 100px auto;
+
+      width: 500px;
+
+      border-radius: 30px;
+
+      box-shadow: 0 5px 15px gray;
+
+    }
+
+
+
+    a {
+
+      text-decoration: none;
+
+      color: black;
+
+      padding: 15px;
+
+      position: relative;
+
+      transition: 0.3s;
+
+    }
+
+
+
+    a:hover {
+
+      color: orange;
+
+      background: #fff5e6;
+
+    }
+
+
+
+    a:first-child {
+
+      color: orange;
+
+    }
+
+
+
+    a::after {
+
+      content: "";
+
+      position: absolute;
+
+      width: 0;
+
+      height: 3px;
+
+      background: orange;
+
+      bottom: 5px;
+
+      left: 50%;
+
+      transition: 0.3s;
+
+    }
+
+
+
+    a:hover::after {
+
+      width: 80%;
+
+      left: 10%;
+
+    }
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <nav>
+
+    <a href="#">Home</a>
+
+    <a href="#">About</a>
+
+    <a href="#">Services</a>
+
+    <a href="#">Contact</a>
+
+  </nav>
+
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,61 @@
+html>
+<head> <title>HTML forms </title>
+</head>
+<body>
+<h1> Learning HTML Form Element and its further fields </h1><HR><BR><HR>
+<form action="example.com/address" method="GET">
+<label for="fname" >First name: </label>
+<input type="text" id="fname" name="First name" value="abc" placeholder="Enter your first name" required>
+<label >Last name: 
+<input type="text" name="Last name" placeholder="Enter your last name">
+</label>
+<label>Email:
+<input type="email" name="Email" placeholder="Enter your Email Id"> 
+</label>
+<label>password:
+<input type="password" name="password" placeholder="Enter your password">
+<label>Age:
+<input type="number"name="Age" min="2" max="200" placeholder="Enter your Age">
+</label>
+<label>DOB:
+<input type="date" name="Dob" placeholder ="Enter your dob" required>
+</label><br><hr>
+
+<label>gender
+<input type="radio" name="gender" value="female"> 
+
+<input type="radio" name="gender" value="male"></label>
+<label>Hobbies
+<input type="radio" name="hobbies" value="reading">
+
+<input type="radio" name="hobbies" value="singing"></label>
+
+
+<input type="submit" value="login">
+<input type="reset" value="reset"><BR><hr>
+<label> READING
+<input type="checkbox" name="hobbies" value="reading"></label>
+<label> SINGING 
+<input type="checkbox" name="hoobies" value="singing"></label><br><hr>
+<textarea  type= "text" rows="5" cols="9" name="Table" ></textarea><br><hr>
+<input type="file" name="resume">
+
+
+
+<br><hr>
+<select name="Country" multiple size="1">
+<option value="" disabled selected >Select an option </option>
+<optgroup label="friends">
+<option value="India"> India</option>
+<option value="Indonesia"> Indonesia</option></optgroup>
+<optgroup label="enemies">
+<option value="Nepal">Nepal</option>
+<option value="China">China</option>
+<option value="Japan" >Japan</option></optgroup>
+
+</select>
+
+
+</form>
+</body>
+</html>

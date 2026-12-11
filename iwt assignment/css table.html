@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Display Property</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        .container {
+            width: 650px;
+            margin: auto;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: normal;
+        }
+
+        .box {
+            background-color: #12b5d1;
+            color: white;
+            padding: 15px;
+            margin: 5px;
+            width: 100px;
+            text-align: center;
+        }
+
+        .dark {
+            background-color: #0875b9;
+        }
+
+        /* BLOCK */
+        .block {
+            display: block;
+        }
+
+        /* INLINE */
+        .inline {
+            display: inline;
+            width: auto;
+        }
+
+        /* INLINE-BLOCK */
+        .inline-block {
+            display: inline-block;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="section">
+        <h3>display: block</h3>
+
+        <div class="box block">Content</div>
+        <div class="box dark block">Content example</div>
+        <div class="box block">Content test</div>
+        <div class="box dark block">Content</div>
+    </div>
+
+    <div class="section">
+        <h3>display: inline</h3>
+
+        <div class="box inline">Content</div>
+        <div class="box dark inline">Content example</div>
+        <div class="box inline">Content test</div>
+        <div class="box dark inline">Content</div>
+    </div>
+
+    <div class="section">
+        <h3>display: inline-block</h3>
+
+        <div class="box inline-block">Longer example content</div>
+        <div class="box dark inline-block">Longer example content</div>
+        <div class="box inline-block">Longer example content</div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Fest 2026 – Registration Form</title>
+</head>
+<body>
+    <h1>Tech Fest 2026 – Registration Form</h1>
+    
+    <form>
+        <p>Student Name: <input type="text" name="studentname"></p>
+        <p>Email Address: <input type="email" name="email"></p>
+        <p>Mobile Number: <input type="tel" name="mobile"></p>
+        <p>Age: <input type="number" name="age" style="width:70px;"></p>
+        
+        <p>Gender: 
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </p>
+        
+        <p>Select Department:
+            <select>
+                <option>-- Select Department --</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+        </p>
+        
+        <p>Select Event:
+            <select>
+                <option>-- Select Event --</option>
+                <option>Hackathon</option>
+                <option>Robo Race</option>
+                <option>Coding Contest</option>
+                <option>Tech Quiz</option>
+            </select>
+        </p>
+        
+        <p>Participation Type:<br>
+            <input type="checkbox"> Individual<br>
+            <input type="checkbox"> Team<br>
+            <input type="checkbox"> Volunteer
+        </p>
+        
+        <p>Comments / Special Requirements:<br>
+            <textarea rows="5" cols="45"></textarea>
+        </p>
+        
+        <p>Date of Participation: <input type="date"></p>
+        
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>

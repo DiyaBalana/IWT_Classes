@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Online Shopping</title>
+    <style>
+        /* Basic Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f9fbfd; /* Very light background for the page */
+        }
+
+        /* --- Navbar Styles (Flexbox) --- */
+        .navbar {
+            background-color: #000000;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            /* Centering the nav links somewhat */
+            margin-left: 50px; 
+        }
+
+        .nav-links li a {
+            color: #e0e0e0;
+            text-decoration: none;
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        .nav-links li a:hover {
+            color: white;
+        }
+
+        .login-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* --- Main Content Container --- */
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* --- Hero Section (Flexbox) --- */
+        .hero-section {
+            background-color: #d4e9f7; /* Light blue */
+            border-radius: 10px;
+            padding: 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+        }
+
+        .hero-text {
+            flex: 1; /* Takes up remaining space */
+        }
+
+        .hero-text h1 {
+            font-size: 38px;
+            color: #000;
+            margin-bottom: 15px;
+        }
+
+        .hero-text p {
+            color: #333;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+
+        .shop-now-btn {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center; /* Centers the bag image */
+            align-items: center;
+        }
+
+        .bag-icon {
+            font-size: 120px; /* Large emoji size to mimic the image */
+        }
+
+        /* --- Categories Section --- */
+        .categories-section h2 {
+            font-size: 24px;
+            margin-bottom: 25px;
+            color: #000;
+        }
+
+        /* Category Grid (Flexbox) */
+        .category-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px; /* Space between cards */
+        }
+
+        .category-card {
+            background-color: #ffffff;
+            flex: 1; /* Makes all cards equal width */
+            padding: 30px 20px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03); /* Subtle shadow */
+            border: 1px solid #f0f0f0;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px); /* Slight lift on hover */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .category-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .category-card p {
+            color: #333;
+            font-weight: 500;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">ShopEase</div>
+        
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        
+        <button class="login-btn">Login</button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-text">
+                <h1>Big Shopping Sale!</h1>
+                <p>Discover amazing products at affordable prices.</p>
+                <button class="shop-now-btn">Shop Now</button>
+            </div>
+            <div class="hero-image">
+                <!-- Using emojis to represent the shopping bags -->
+                <div class="bag-icon">🛍️</div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <h2>Shop By Category</h2>
+            
+            <div class="category-grid">
+                <!-- Card 1 -->
+                <div class="category-card">
+                    <div class="category-icon">📱</div>
+                    <p>Mobiles</p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="category-card">
+                    <div class="category-icon">💻</div>
+                    <p>Laptops</p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="category-card">
+                    <div class="category-icon">👕</div>
+                    <p>Fashion</p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="category-card">
+                    <div class="category-icon">⌚</div>
+                    <p>Accessories</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

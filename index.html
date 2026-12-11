@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechStore</title>
+
+<style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f6fa;
+    color: #222;
+}
+
+/* Sticky Navigation Bar */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00b4d8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00b4d8;
+}
+
+/* Static Positioning */
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #e3f2fd;
+}
+
+.hero h1 {
+    color: #14213d;
+    font-size: 38px;
+    margin-bottom: 15px;
+    position: static;
+}
+
+.hero p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+    position: static;
+}
+
+/* Products Section */
+.products {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.products h2 {
+    color: #14213d;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #777;
+    margin: 12px 0 35px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Relative Positioning */
+.product-card {
+    position: relative;
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Product Images */
+.product-image {
+    width: 100%;
+    height: 190px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Absolute Positioning */
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #e63946;
+    color: white;
+    padding: 7px 14px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 5px;
+    z-index: 2;
+}
+
+.new {
+    background-color: #2a9d8f;
+}
+
+/* Product Details */
+.product-card h3 {
+    color: #14213d;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.product-card h4 {
+    color: #0077b6;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+/* View Details Button */
+.product-card button {
+    background-color: #14213d;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #0077b6;
+}
+
+/* Offers Section */
+.offers {
+    background-color: #e3f2fd;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.offers h2 {
+    color: #14213d;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+/* Fixed Help Button */
+.help-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background-color: #0077b6;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 2000;
+}
+
+.help-button:hover {
+    background-color: #14213d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">Tech<span>Store</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#offers">Offers</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Welcome to TechStore</h1>
+
+    <p>
+        Discover the latest technology products at amazing prices.
+        Find the perfect gadgets for your everyday needs.
+    </p>
+</section>
+
+<!-- Featured Products -->
+<section class="products" id="products">
+
+    <h2>Featured Products</h2>
+
+    <p class="subtitle">
+        Explore Our Latest Technology Collection
+    </p>
+
+    <div class="product-container">
+
+        <!-- Laptop -->
+        <div class="product-card">
+            <span class="badge">SALE</span>
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600" alt="Laptop">
+            </div>
+
+            <h3>Premium Laptop</h3>
+
+            <p class="description">
+                Powerful performance, fast processing and stylish design.
+            </p>
+
+            <h4>₹65,999</h4>
+
+            <button>View Details</button>
+        </div>
+
+        <!-- Headphones -->
+        <div class="product-card">
+            <span class="badge new">NEW</span>
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Headphones">
+            </div>
+
+            <h3>Wireless Headphones</h3>
+
+            <p class="description">
+                Enjoy premium sound quality with comfortable headphones.
+            </p>
+
+            <h4>₹3,499</h4>
+
+            <button>View Details</button>
+        </div>
+
+        <!-- Smartwatch -->
+        <div class="product-card">
+            <span class="badge">SALE</span>
+
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Smartwatch">
+            </div>
+
+            <h3>Smart Watch</h3>
+
+            <p class="description">
+                Track your fitness and stay connected every day.
+            </p>
+
+            <h4>₹5,999</h4>
+
+            <button>View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Offers -->
+<section class="offers" id="offers">
+    <h2>Special Offers</h2>
+
+    <p>
+        Get exciting discounts on our latest technology products!
+    </p>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+    <h3>TechStore</h3>
+    <p>Contact: support@techstore.com</p>
+    <p>© 2026 TechStore. All Rights Reserved.</p>
+</footer>
+
+<!-- Fixed Help Button -->
+<button class="help-button" title="Need Help?">?</button>
+
+</body>
+</html>
